@@ -1,0 +1,17 @@
+Original rows: 15
+Duplicates removed: 1
+Rows removed for missing values: 1
+Rows removed as invalid: 1
+Cleaned rows: 12
+Feasible designs: 4
+
+Recommended design: C
+Material: Aluminum
+Stress: 93.333 MPa
+FoS: 2.957
+Mass: 2.90 kg
+Cost: $42.00
+Safety per kg: 1.020
+
+Requirements: FoS >= 2, mass <= 4 kg, cost <= $60.
+Ranking: Safety_per_kg = FoS / Mass_kg.
